@@ -11,7 +11,7 @@ Date: 2026-11-30. This is a **test deployment of the first Holm integration**, n
 - Peer: `zyt-space`; host is within the existing Space grant.
 - The initial deployment did not use `--force`. Later updates used it only for this same newly created app.
 - CLI: 0.321.0; target node reports 0.325.0. Validation and deployment succeeded despite the version warning. Neither binary was upgraded.
-- Source branch: `holm-adapter`; consult git history and the fork for commit/push status. No release tag, upstream PR, AppStore submission or additional maintainer message has been made.
+- Source branch: `holm-adapter`; the separate `holm/v0.1.0` packaging tag contains the installable output. This file captures pre-publication checks; consult RELEASE.md and the current source branch for post-publication install evidence. No upstream PR, AppStore submission or additional maintainer message is part of this release.
 
 ## Automated checks
 
@@ -136,7 +136,7 @@ The user approved committing/pushing the current source and publishing/testing t
 - Complete any remaining core-feature coverage (such as trash/restore, category ordering, shortcuts and note links); the live-account checklist above is user-verified.
 - Review of limits and release readiness; stress/limit behavior on the real node has not been established.
 - Team tracker update with the deployed URL and issue link.
-- Installable `holm/v0.1.0` release commit/tag including generated output, and a clean-node install test.
+- Record the post-publication clean Git-install test on the current source branch. This tag already includes the generated output; installation evidence cannot be added to an immutable published tag afterward.
 - 60-second demo and upstream PR, or a credited maintained fork according to the maintainer's response.
 
 The implementation does not provide mobile support, offline queues, automatic conflict merging, version history or automatic backups. Keep exported backups of important notes while testing.

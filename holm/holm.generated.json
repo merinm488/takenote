@@ -1,0 +1,25 @@
+{
+  "digest": "sha256:2682247cab7514f60c8d8dfda381868630d2da5f4e019d9d5d95d31ba1f024e2",
+  "inputs": {
+    "symbolHash": "sha256:99c8624499a3e2bd26410e1f09a1f100410e66eadafd842a95ce722166bc219f",
+    "themeColor": "#5183f5",
+    "name": "TakeNote",
+    "subtitle": "Private notes on Holm. An independent TakeNote deployment, credited to Tania Rascia and contributors.",
+    "iconStyle": "flat"
+  },
+  "generator": {
+    "id": "holm app identity generate",
+    "version": "0.321.0",
+    "dependencies": {}
+  },
+  "outputs": {
+    "web/404.html": "sha256:f0f35b2c73fdfa3e3b4001c04af58ec6d1665078e1e3490baff5a5c85b157f88",
+    "web/apple-touch-icon.png": "sha256:c80b53cec67c9e8090572f7f2db9a1caf358849ceea1b4568141b3702bd4034f",
+    "web/favicon.png": "sha256:7edbab66c8b0abf6acb1f27adcc2893e045ecfa533d9c6268e95846a3be385b2",
+    "web/icon-192.png": "sha256:06ebcd5adeab1e43f5c076488c914e4c3b526bf019e1d0552eddb0ad14495c67",
+    "web/icon-512.png": "sha256:43fc2e8590acd392a7cb65d962aba35ceb2d813bcd3f28a258f1a8ce90b2f009",
+    "web/icon-maskable-512.png": "sha256:46177649e8e19382282dcdfcd84168209d77642e6016e3c6984a5fe900d71d7d",
+    "web/manifest.webmanifest": "sha256:11eb0984537fb45a816f807c79763415a781dacef5704b484178f704ed609b4f",
+    "web/social_preview.png": "sha256:d50f4450ac12a811039b6b0c6226ee85b5720ea5364495933324b79a05eda658"
+  }
+}
